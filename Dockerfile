@@ -41,9 +41,29 @@ COPY --from=assets --chown=www-data:www-data /home/www-data/website/public/build
 # Folders written at runtime (uploads and thumbnails are volumes)
 RUN mkdir -p var public/uploads public/thumbnail \
   && chown -R www-data:www-data var public/uploads public/thumbnail
+# Build metadata (not secret), given by the Image workflow; defaults for a plain local "docker build". At the end of
+# the stage: a new value only rebuilds this layer.
+ARG BUILD_DATE="unknown"
+ARG BUILD_VERSION="local"
+ARG BUILD_BRANCH="local"
+ARG BUILD_COMMIT="local"
+ENV BUILD_DATE=${BUILD_DATE} \
+    BUILD_VERSION=${BUILD_VERSION} \
+    BUILD_BRANCH=${BUILD_BRANCH} \
+    BUILD_COMMIT=${BUILD_COMMIT}
 CMD ["php-fpm"]
 
 # ---------- Nginx: the public folder only ----------
 FROM ${NGINX_IMAGE} AS nginx
 WORKDIR /home/www-data/website
 COPY --from=php /home/www-data/website/public ./public
+# Build metadata (not secret), given by the Image workflow; defaults for a plain local "docker build". At the end of
+# the stage: a new value only rebuilds this layer.
+ARG BUILD_DATE="unknown"
+ARG BUILD_VERSION="local"
+ARG BUILD_BRANCH="local"
+ARG BUILD_COMMIT="local"
+ENV BUILD_DATE=${BUILD_DATE} \
+    BUILD_VERSION=${BUILD_VERSION} \
+    BUILD_BRANCH=${BUILD_BRANCH} \
+    BUILD_COMMIT=${BUILD_COMMIT}
