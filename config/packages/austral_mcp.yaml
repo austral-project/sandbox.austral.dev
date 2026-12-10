@@ -14,7 +14,21 @@ austral_mcp:
     # Modules exposed to the AI, none by default. Each module is based on a module of the admin ("admin_module", its
     # path): the AI reads and changes the fields of its form, with the rights of the user in the admin. The key is
     # the prefix of the tools: news_list, news_get, news_update.
-    modules: {}
+    modules:
+        domain:
+            admin_module:   domain
+            description:    "Domains of the website (host, language, homepage)"
+        email_template:
+            admin_module:   email/template
+            description:    "Templates of the emails sent by the website"
+        graphic_item:
+            admin_module:   config/graphic-item
+            description:    "Graphic items (pictograms) usable in the contents"
+        log_errors:
+            admin_module:   log/errors
+            description:    "Errors logged by the application"
+            actions:
+                update:     false
     #   news:
     #       admin_module:   news
     #       description:    "News articles of the website"
