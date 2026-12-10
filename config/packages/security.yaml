@@ -4,13 +4,19 @@ security:
       pattern: ^/(_profiler(/|$)|(_wdt|assets|build)/)
       security: false
 
+    austral_mcp_oauth:
+      pattern: ^(%austral_mcp.path%/oauth/|/\.well-known/oauth-)
+      security: false
+
     austral_mcp:
-      pattern: ^/mcp$
+      pattern: ^%austral_mcp.path%$
       stateless: true
       provider: austral_security_user
       user_checker: austral.security.user_checker
+      entry_point: austral.mcp.authentication_entry_point
       access_token:
-        token_handler: austral.mcp.access_token_handler
+        token_handler: austral.mcp.token_handler
+        failure_handler: austral.mcp.authentication_entry_point
 
     austral_admin:
       pattern: ^%austral_admin.path%
@@ -46,7 +52,7 @@ security:
 
   # the first matching rule is used
   access_control:
-    - { path: ^/mcp$, roles: IS_AUTHENTICATED_FULLY }
+    - { path: '^%austral_mcp.path%$', roles: IS_AUTHENTICATED_FULLY }
     - { path: '^%austral_admin.path%/(login|logout|password)', roles: PUBLIC_ACCESS }
     - { path: '^%austral_admin.path%', roles: ROLE_ADMIN_ACCESS }
 
