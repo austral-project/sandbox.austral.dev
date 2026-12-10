@@ -1,0 +1,34 @@
+austral_admin:
+    path:                   /austral-admin   # prefix of the URLs, also the parameter %austral_admin.path%
+    name:                   Austral          # name of the project in the admin
+
+    languages:
+        interface:          [ en, fr ]       # languages of the interface, the first by default
+        content:            [ ]              # languages of the content: the URLs of the forms end with /{language}
+
+    # list:
+    #     per_page:         30               # 0 for no pagination
+    # export:
+    #     csv_delimiter:    ','
+
+    # Sender of the login link and password reset mails (symfony/mailer), no mail when null
+    mail:
+        from:             admin@austral.dev
+        from_name:        Austral
+
+
+    security:
+        password_reset:   true             # pages "password forgotten" and "reset", need mail.from
+        login_link:       true             # page "login link", needs login_link in the firewall and mail.from
+        # Login pages: image of the right column (path or URL), null for no image
+        background:       /bundles/australdesign/images/austral.jpg
+        # Link "Back to the website" at the bottom of the login pages, null to hide it
+        website_url:      /
+        # Credits line at the bottom of the login pages, hidden when the label is null
+        credits:
+            label:          Powered by
+            link_entitled:  Austral
+            link_url:       https://austral.dev
+
+    # Modules of the application (or the attribute #[AsAdminModule] on the Admin class)
+    modules: { }

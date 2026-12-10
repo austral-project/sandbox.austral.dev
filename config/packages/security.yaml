@@ -1,0 +1,62 @@
+security:
+  firewalls:
+    dev:
+      pattern: ^/(_profiler(/|$)|(_wdt|assets|build)/)
+      security: false
+
+    austral_mcp:
+      pattern: ^/mcp$
+      stateless: true
+      provider: austral_security_user
+      user_checker: austral.security.user_checker
+      access_token:
+        token_handler: austral.mcp.access_token_handler
+
+    austral_admin:
+      pattern: ^%austral_admin.path%
+      lazy: true
+      provider: austral_security_user
+      user_checker: austral.security.user_checker
+      form_login:
+        login_path: austral_admin_security_login
+        check_path: austral_admin_security_login
+        default_target_path: austral_admin_index
+        use_referer: true
+        enable_csrf: true
+      login_link:
+        check_route: austral_admin_security_login_link_check
+        # the link stops working when one of these properties changes
+        signature_properties: [ id, email, password, isActive ]
+        lifetime: 600 # seconds
+        max_uses: 1
+        # the link opens a confirmation page and logs in on submit: mail scanners do not use the link up
+        check_post_only: true
+        login_path: austral_admin_security_login
+        default_target_path: austral_admin_index
+      login_throttling:
+        max_attempts: 5
+        interval: '15 minutes'
+      remember_me:
+        secret: '%kernel.secret%'
+        lifetime: 604800 # 1 week, only when "remember me" is checked
+        signature_properties: [ password, isActive ]
+      logout:
+        path: austral_admin_security_logout
+        target: austral_admin_security_login
+
+  # the first matching rule is used
+  access_control:
+    - { path: ^/mcp$, roles: IS_AUTHENTICATED_FULLY }
+    - { path: '^%austral_admin.path%/(login|logout|password)', roles: PUBLIC_ACCESS }
+    - { path: '^%austral_admin.path%', roles: ROLE_ADMIN_ACCESS }
+
+when@test:
+    security:
+        password_hashers:
+            # Password hashers are resource-intensive by design to ensure security.
+            # In tests, it's safe to reduce their cost to improve performance.
+            Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface:
+                algorithm: auto
+                cost: 4 # Lowest possible value for bcrypt
+                time_cost: 3 # Lowest possible value for argon
+                memory_cost: 10 # Lowest possible value for argon

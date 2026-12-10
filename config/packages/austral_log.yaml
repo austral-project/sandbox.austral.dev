@@ -1,0 +1,37 @@
+austral_log:
+    # The errors of the site (Monolog level "error" or higher, every channel) are recorded in the database.
+    enabled:    true
+    # Lowest level recorded: error, critical, alert or emergency
+    level:      error
+
+    # The HTTP errors of the visitors (4xx) are not recorded, except these codes; the 5xx are always recorded
+    # capture_client_errors: [ 404, 403 ]
+
+    # Doctrine connection of the tables; the errors are written by a second connection, out of the transactions
+    # connection: default
+
+    # Occurrences kept by error, the last ones
+    occurrences_limit: 50
+
+    # austral:log:purge (to run every day) deletes the errors resolved or archived for more than X days;
+    # the new, in progress and ignored errors are never purged. 0: no purge
+    purge:
+        after_days: 90
+        statuses:   [ resolved, archived ]
+
+    # austral:log:report (to run every hour) sends the new errors and the regressions by email, at most once
+    # by period; needs symfony/mailer and twig/twig
+    report:
+        enabled:    false
+        frequency:  daily           # hourly, daily or weekly
+        # recipients: [ dev@example.com ]
+        # from:       no-reply@example.com
+
+    # Classes of the application (src/Entity/Austral/LogBundle): these are the defaults
+    # entities:
+    #     error:      App\Entity\Austral\LogBundle\ErrorLog
+    #     occurrence: App\Entity\Austral\LogBundle\ErrorOccurrence
+
+when@test:
+    austral_log:
+        enabled: false
