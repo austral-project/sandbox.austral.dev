@@ -15,4 +15,6 @@ jobs:
     uses: austral-project/.github/.github/workflows/project-image.yml@master
     with:
       image: australproject/sandbox
+      php-description: "Austral V4 sandbox: PHP-FPM image with the Symfony app, vendor and built assets."
+      nginx-description: "Austral V4 sandbox: Nginx image serving the public folder, PHP sent to the php service."
     secrets: inherit
