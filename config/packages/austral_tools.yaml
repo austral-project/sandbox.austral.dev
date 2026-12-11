@@ -1,0 +1,11 @@
+# The worker "messenger:consume" runs in its own container: its heartbeat must be in a pool shared with php-fpm,
+# otherwise email-bundle and notify-bundle never see it and always send at once.
+framework:
+    cache:
+        pools:
+            austral.status.cache:
+                adapter: cache.adapter.doctrine_dbal
+
+austral_tools:
+    status:
+        cache_pool: austral.status.cache
