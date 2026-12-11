@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "85830dc9ea5c557fb4096c63354115bf",
+    "content-hash": "41edf922ae5aba9108ff1e4c5c3815c6",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -312,12 +312,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/design-bundle.git",
-                "reference": "37eae28fc2c6409bd3223bbdcc1b31c554815237"
+                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/37eae28fc2c6409bd3223bbdcc1b31c554815237",
-                "reference": "37eae28fc2c6409bd3223bbdcc1b31c554815237",
+                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
+                "reference": "fc6fd305219a3e0db862aac4e46f5b31189e8e5f",
                 "shasum": ""
             },
             "require": {
@@ -379,7 +379,7 @@
                 "issues": "https://github.com/austral-project/design-bundle/issues",
                 "source": "https://github.com/austral-project/design-bundle/tree/4.x"
             },
-            "time": "2026-12-10T15:15:02+00:00"
+            "time": "2026-12-10T15:29:46+00:00"
         },
         {
             "name": "austral/domain-bundle",
@@ -484,12 +484,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/email-bundle.git",
-                "reference": "7868298eb1f7cc582cbe4a3af150d15fcaa1de0a"
+                "reference": "538e180787cf003cacd30d79908dde4c4e131bd3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/email-bundle/zipball/7868298eb1f7cc582cbe4a3af150d15fcaa1de0a",
-                "reference": "7868298eb1f7cc582cbe4a3af150d15fcaa1de0a",
+                "url": "https://api.github.com/repos/austral-project/email-bundle/zipball/538e180787cf003cacd30d79908dde4c4e131bd3",
+                "reference": "538e180787cf003cacd30d79908dde4c4e131bd3",
                 "shasum": ""
             },
             "require": {
@@ -577,7 +577,7 @@
                 "issues": "https://github.com/austral-project/email-bundle/issues",
                 "source": "https://github.com/austral-project/email-bundle/tree/4.x"
             },
-            "time": "2026-12-10T15:16:25+00:00"
+            "time": "2026-12-11T04:18:48+00:00"
         },
         {
             "name": "austral/entity-bundle",
@@ -1395,12 +1395,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/notify-bundle.git",
-                "reference": "786bfe5ec7d9695983599d19ff7b1a5346c64ef0"
+                "reference": "f2d4617edcce803b0002d06c3ea0d8c5f5156ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/notify-bundle/zipball/786bfe5ec7d9695983599d19ff7b1a5346c64ef0",
-                "reference": "786bfe5ec7d9695983599d19ff7b1a5346c64ef0",
+                "url": "https://api.github.com/repos/austral-project/notify-bundle/zipball/f2d4617edcce803b0002d06c3ea0d8c5f5156ca3",
+                "reference": "f2d4617edcce803b0002d06c3ea0d8c5f5156ca3",
                 "shasum": ""
             },
             "require": {
@@ -1480,7 +1480,7 @@
                 "issues": "https://github.com/austral-project/notify-bundle/issues",
                 "source": "https://github.com/austral-project/notify-bundle/tree/4.x"
             },
-            "time": "2026-12-09T13:40:08+00:00"
+            "time": "2026-12-11T04:19:23+00:00"
         },
         {
             "name": "austral/security-bundle",
@@ -1575,12 +1575,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/tools-bundle.git",
-                "reference": "f993ee84ff782ec4a1768ce8bcdc06d663eaf76f"
+                "reference": "cc7947cc6fed1f4ac026a2c133a98a9e56c95591"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/f993ee84ff782ec4a1768ce8bcdc06d663eaf76f",
-                "reference": "f993ee84ff782ec4a1768ce8bcdc06d663eaf76f",
+                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/cc7947cc6fed1f4ac026a2c133a98a9e56c95591",
+                "reference": "cc7947cc6fed1f4ac026a2c133a98a9e56c95591",
                 "shasum": ""
             },
             "require": {
@@ -1589,6 +1589,9 @@
                 "ext-fileinfo": "*",
                 "gedmo/doctrine-extensions": "^v3.21",
                 "php": ">=8.4 <9.0",
+                "psr/cache": "^2.0 || ^3.0",
+                "psr/clock": "^1.0",
+                "psr/log": "^1.1 || ^2.0 || ^3.0",
                 "ramsey/uuid": "^4.9",
                 "symfony/config": "^7.4",
                 "symfony/console": "^7.4",
@@ -1613,11 +1616,16 @@
                 "phpunit/phpunit": "^10.5 || ^11",
                 "rector/rector": "^2.0",
                 "symfony/browser-kit": "^7.4",
+                "symfony/cache": "^7.4",
                 "symfony/css-selector": "^7.4",
                 "symfony/debug-bundle": "^7.4",
+                "symfony/messenger": "^7.4",
                 "symfony/phpunit-bridge": "^7.4",
                 "symfony/stopwatch": "^7.4",
                 "symfony/web-profiler-bundle": "^7.4"
+            },
+            "suggest": {
+                "symfony/messenger": "Heartbeat of the worker messenger:consume, read by ServicesStatusChecker (email-bundle, notify-bundle)"
             },
             "default-branch": true,
             "type": "symfony-bundle",
@@ -1652,7 +1660,7 @@
                 "issues": "https://github.com/austral-project/tools-bundle/issues",
                 "source": "https://github.com/austral-project/tools-bundle/tree/4.x"
             },
-            "time": "2026-12-09T06:16:23+00:00"
+            "time": "2026-12-11T04:16:33+00:00"
         },
         {
             "name": "brick/math",
@@ -5747,6 +5755,82 @@
             "time": "2026-11-24T18:01:43+00:00"
         },
         {
+            "name": "symfony/doctrine-messenger",
+            "version": "v7.4.24",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/doctrine-messenger.git",
+                "reference": "7191c0d37f4a0523e4fee5d8929170726c28327b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/doctrine-messenger/zipball/7191c0d37f4a0523e4fee5d8929170726c28327b",
+                "reference": "7191c0d37f4a0523e4fee5d8929170726c28327b",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/dbal": "^3.6|^4",
+                "php": ">=8.2",
+                "symfony/messenger": "^7.2|^8.0",
+                "symfony/service-contracts": "^2.5|^3"
+            },
+            "conflict": {
+                "doctrine/persistence": "<1.3"
+            },
+            "require-dev": {
+                "doctrine/persistence": "^1.3|^2|^3|^4",
+                "symfony/property-access": "^6.4|^7.0|^8.0",
+                "symfony/serializer": "^6.4|^7.0|^8.0"
+            },
+            "type": "symfony-messenger-bridge",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Messenger\\Bridge\\Doctrine\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony Doctrine Messenger Bridge",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/doctrine-messenger/tree/v7.4.24"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-11-10T01:07:41+00:00"
+        },
+        {
             "name": "symfony/dotenv",
             "version": "v7.4.18",
             "source": {
@@ -7256,6 +7340,100 @@
                 }
             ],
             "time": "2026-11-03T07:28:05+00:00"
+        },
+        {
+            "name": "symfony/messenger",
+            "version": "v7.4.26",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/messenger.git",
+                "reference": "a58b79512dc265b7da2ef159047f20d0d03471b1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/messenger/zipball/a58b79512dc265b7da2ef159047f20d0d03471b1",
+                "reference": "a58b79512dc265b7da2ef159047f20d0d03471b1",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2",
+                "psr/log": "^1|^2|^3",
+                "symfony/clock": "^6.4|^7.0|^8.0",
+                "symfony/deprecation-contracts": "^2.5|^3"
+            },
+            "conflict": {
+                "symfony/console": "<7.2",
+                "symfony/event-dispatcher": "<6.4",
+                "symfony/event-dispatcher-contracts": "<2.5",
+                "symfony/framework-bundle": "<6.4",
+                "symfony/http-kernel": "<7.3",
+                "symfony/lock": "<7.4",
+                "symfony/serializer": "<6.4.32|>=7.3,<7.3.10|>=7.4,<7.4.4|>=8.0,<8.0.4"
+            },
+            "require-dev": {
+                "psr/cache": "^1.0|^2.0|^3.0",
+                "symfony/console": "^7.2|^8.0",
+                "symfony/dependency-injection": "^6.4|^7.0|^8.0",
+                "symfony/event-dispatcher": "^6.4|^7.0|^8.0",
+                "symfony/http-kernel": "^7.3|^8.0",
+                "symfony/lock": "^7.4|^8.0",
+                "symfony/process": "^6.4|^7.0|^8.0",
+                "symfony/property-access": "^6.4|^7.0|^8.0",
+                "symfony/rate-limiter": "^6.4|^7.0|^8.0",
+                "symfony/routing": "^6.4|^7.0|^8.0",
+                "symfony/serializer": "^6.4.32|~7.3.10|^7.4.4|^8.0.4",
+                "symfony/service-contracts": "^2.5|^3",
+                "symfony/stopwatch": "^6.4|^7.0|^8.0",
+                "symfony/validator": "^6.4|^7.0|^8.0",
+                "symfony/var-dumper": "^6.4|^7.0|^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\Messenger\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Samuel Roze",
+                    "email": "samuel.roze@gmail.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Helps applications send and receive messages to/from other applications or via message queues",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/messenger/tree/v7.4.26"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-10T10:51:28+00:00"
         },
         {
             "name": "symfony/mime",

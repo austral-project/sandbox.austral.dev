@@ -28,6 +28,8 @@
     "austral/notify-bundle": "4.x-dev",
     "austral/mcp-bundle": "4.x-dev",
     "doctrine/doctrine-migrations-bundle": "*",
+    "symfony/messenger": "7.4.*",
+    "symfony/doctrine-messenger": "7.4.*",
     "symfony/console": "7.4.*",
     "symfony/dotenv": "7.4.*",
     "symfony/flex": "^2",

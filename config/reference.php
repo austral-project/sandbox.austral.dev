@@ -771,6 +771,12 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         ...<string, mixed>
  *     },
  * }
+ * @psalm-type AustralToolsConfig = array{
+ *     status?: array{
+ *         cache_pool?: scalar|Param|null, // Cache pool (PSR-6) of the heartbeats of the commands, shared by the worker and the application when they run in different containers or servers // Default: "cache.app"
+ *         ttl?: int|Param, // Seconds after which a command without heartbeat is seen as stopped // Default: 30
+ *     },
+ * }
  * @psalm-type DoctrineConfig = array{
  *     dbal?: array{
  *         default_connection?: scalar|Param|null,
@@ -1887,6 +1893,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     framework?: FrameworkConfig,
  *     twig?: TwigConfig,
  *     twig_extra?: TwigExtraConfig,
+ *     austral_tools?: AustralToolsConfig,
  *     doctrine?: DoctrineConfig,
  *     austral_http?: AustralHttpConfig,
  *     austral_cache?: AustralCacheConfig,
@@ -1912,6 +1919,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         framework?: FrameworkConfig,
  *         twig?: TwigConfig,
  *         twig_extra?: TwigExtraConfig,
+ *         austral_tools?: AustralToolsConfig,
  *         doctrine?: DoctrineConfig,
  *         austral_http?: AustralHttpConfig,
  *         austral_cache?: AustralCacheConfig,
@@ -1939,6 +1947,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         framework?: FrameworkConfig,
  *         twig?: TwigConfig,
  *         twig_extra?: TwigExtraConfig,
+ *         austral_tools?: AustralToolsConfig,
  *         doctrine?: DoctrineConfig,
  *         austral_http?: AustralHttpConfig,
  *         austral_cache?: AustralCacheConfig,
@@ -1965,6 +1974,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         framework?: FrameworkConfig,
  *         twig?: TwigConfig,
  *         twig_extra?: TwigExtraConfig,
+ *         austral_tools?: AustralToolsConfig,
  *         doctrine?: DoctrineConfig,
  *         austral_http?: AustralHttpConfig,
  *         austral_cache?: AustralCacheConfig,
