@@ -29,4 +29,6 @@ return [
     Symfony\Bundle\MercureBundle\MercureBundle::class => ['all' => true],
     Austral\NotifyBundle\AustralNotifyBundle::class => ['all' => true],
     Austral\McpBundle\AustralMcpBundle::class => ['all' => true],
+    Austral\ContentBlockBundle\AustralContentBlockBundle::class => ['all' => true],
+    Symfony\Bundle\DebugBundle\DebugBundle::class => ['dev' => true],
 ];

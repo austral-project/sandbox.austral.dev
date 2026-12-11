@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41edf922ae5aba9108ff1e4c5c3815c6",
+    "content-hash": "bce9e45ce4ec239273cd6cff9687b2ab",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -247,6 +247,104 @@
                 "source": "https://github.com/austral-project/cache-bundle/tree/4.x"
             },
             "time": "2026-12-09T05:41:12+00:00"
+        },
+        {
+            "name": "austral/content-block-bundle",
+            "version": "4.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/austral-project/content-block-bundle.git",
+                "reference": "c4136d97f44ce4a0569c300641b9ac552fe35b2d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/austral-project/content-block-bundle/zipball/c4136d97f44ce4a0569c300641b9ac552fe35b2d",
+                "reference": "c4136d97f44ce4a0569c300641b9ac552fe35b2d",
+                "shasum": ""
+            },
+            "require": {
+                "austral/admin-bundle": "^4.0",
+                "austral/cache-bundle": "^4.0",
+                "austral/contracts": "^4.0",
+                "austral/design-bundle": "^4.0",
+                "austral/entity-bundle": "^4.0",
+                "austral/entity-file-bundle": "^4.0",
+                "austral/entity-translate-bundle": "^4.0",
+                "austral/filter-bundle": "^4.0",
+                "austral/form-bundle": "^4.0",
+                "austral/list-bundle": "^4.0",
+                "doctrine/collections": "^2.2 || ^3.1",
+                "doctrine/doctrine-bundle": "^3.2.2",
+                "doctrine/orm": "^3.7",
+                "ext-filter": "*",
+                "php": ">=8.4 <9.0",
+                "psr/log": "^2.0 || ^3.0",
+                "ramsey/uuid": "^4.9.1",
+                "symfony/cache-contracts": "^3.5",
+                "symfony/config": "^7.4",
+                "symfony/dependency-injection": "^7.4",
+                "symfony/event-dispatcher-contracts": "^3.5",
+                "symfony/form": "^7.4",
+                "symfony/html-sanitizer": "^7.4",
+                "symfony/http-client": "^7.4",
+                "symfony/http-client-contracts": "^3.5",
+                "symfony/http-foundation": "^7.4",
+                "symfony/http-kernel": "^7.4",
+                "symfony/options-resolver": "^7.4",
+                "symfony/security-core": "^7.4",
+                "symfony/service-contracts": "^3.5",
+                "symfony/translation-contracts": "^3.5",
+                "symfony/twig-bundle": "^7.4",
+                "symfony/validator": "^7.4",
+                "symfony/yaml": "^7.4",
+                "twig/twig": "^3.21"
+            },
+            "require-dev": {
+                "austral/domain-bundle": "^4.0",
+                "austral/graphic-items-bundle": "^4.0",
+                "friendsofphp/php-cs-fixer": "^3.64",
+                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan-symfony": "^2.0",
+                "phpunit/phpunit": "^11.5",
+                "symfony/browser-kit": "^7.4",
+                "symfony/dom-crawler": "^7.4",
+                "symfony/framework-bundle": "^7.4"
+            },
+            "suggest": {
+                "austral/domain-bundle": "Multi-domain libraries, navigations and guidelines (src/Bridge/Domain)",
+                "austral/graphic-items-bundle": "Field type \"graphicItem\": a picto rendered by <twig:Austral:GraphicItem> (src/Bridge/GraphicItems), and the selector of pictos in the admin forms of the blocks",
+                "austral/seo-bundle": "Internal links of the blocks resolved (Austral\\Contracts\\Link\\LinkResolverInterface)"
+            },
+            "default-branch": true,
+            "type": "symfony-bundle",
+            "autoload": {
+                "psr-4": {
+                    "Austral\\ContentBlockBundle\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Matthieu Beurel",
+                    "email": "matthieu@austral.dev",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Create content blocks to add to the website",
+            "homepage": "https://austral.dev",
+            "keywords": [
+                "Austral",
+                "Editor content block",
+                "symfony"
+            ],
+            "support": {
+                "issues": "https://github.com/austral-project/content-block-bundle/issues",
+                "source": "https://github.com/austral-project/content-block-bundle/tree/4.x"
+            },
+            "time": "2026-12-11T11:21:20+00:00"
         },
         {
             "name": "austral/contracts",
@@ -1575,12 +1673,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/tools-bundle.git",
-                "reference": "cc7947cc6fed1f4ac026a2c133a98a9e56c95591"
+                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/cc7947cc6fed1f4ac026a2c133a98a9e56c95591",
-                "reference": "cc7947cc6fed1f4ac026a2c133a98a9e56c95591",
+                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/348fcfd933c002a444649cb08e2ae812a07b9ca7",
+                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7",
                 "shasum": ""
             },
             "require": {
@@ -1660,7 +1758,7 @@
                 "issues": "https://github.com/austral-project/tools-bundle/issues",
                 "source": "https://github.com/austral-project/tools-bundle/tree/4.x"
             },
-            "time": "2026-12-11T04:16:33+00:00"
+            "time": "2026-12-11T04:53:38+00:00"
         },
         {
             "name": "brick/math",
@@ -11399,6 +11497,81 @@
     ],
     "packages-dev": [
         {
+            "name": "symfony/debug-bundle",
+            "version": "v7.4.25",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/debug-bundle.git",
+                "reference": "5b514ad9ccf925b1e002183416a62c6c39232fcb"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/debug-bundle/zipball/5b514ad9ccf925b1e002183416a62c6c39232fcb",
+                "reference": "5b514ad9ccf925b1e002183416a62c6c39232fcb",
+                "shasum": ""
+            },
+            "require": {
+                "composer-runtime-api": ">=2.1",
+                "ext-xml": "*",
+                "php": ">=8.2",
+                "symfony/config": "^7.3|^8.0",
+                "symfony/dependency-injection": "^6.4|^7.0|^8.0",
+                "symfony/http-kernel": "^6.4|^7.0|^8.0",
+                "symfony/twig-bridge": "^6.4|^7.0|^8.0",
+                "symfony/var-dumper": "^6.4|^7.0|^8.0"
+            },
+            "require-dev": {
+                "symfony/web-profiler-bundle": "^6.4|^7.0|^8.0"
+            },
+            "type": "symfony-bundle",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Bundle\\DebugBundle\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Provides a tight integration of the Symfony VarDumper component and the ServerLogCommand from MonologBridge into the Symfony full-stack framework",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/debug-bundle/tree/v7.4.25"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-06-05T06:22:21+00:00"
+        },
+        {
             "name": "symfony/web-profiler-bundle",
             "version": "v7.4.24",
             "source": {
@@ -11494,6 +11667,7 @@
     "stability-flags": {
         "austral/admin-bundle": 20,
         "austral/cache-bundle": 20,
+        "austral/content-block-bundle": 20,
         "austral/contracts": 20,
         "austral/design-bundle": 20,
         "austral/domain-bundle": 20,

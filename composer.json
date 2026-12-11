@@ -27,6 +27,7 @@
     "austral/graphic-items-bundle": "4.x-dev",
     "austral/notify-bundle": "4.x-dev",
     "austral/mcp-bundle": "4.x-dev",
+    "austral/content-block-bundle": "4.x-dev",
     "doctrine/doctrine-migrations-bundle": "*",
     "symfony/messenger": "7.4.*",
     "symfony/doctrine-messenger": "7.4.*",
@@ -94,6 +95,7 @@
   },
   "require-dev": {
     "symfony/stopwatch": "7.4.*",
-    "symfony/web-profiler-bundle": "7.4.*"
+    "symfony/web-profiler-bundle": "7.4.*",
+    "symfony/debug-bundle": "7.4.*"
   }
 }
