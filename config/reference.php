@@ -1775,7 +1775,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  * @psalm-type AustralDesignConfig = array{
  *     picto?: array{ // Pictos of the component Austral:Picto: SVG files named by their path without extension (austral-picto/check)
  *         paths?: list<scalar|Param|null>,
- *         default?: scalar|Param|null, // Picto rendered when the component has no name // Default: "austral-picto/circle-help"
+ *         default?: scalar|Param|null, // Picto rendered when the component has no name, or a name that no folder and no provider has // Default: "austral-picto/circle-help"
+ *         sources?: list<scalar|Param|null>,
  *     },
  * }
  * @psalm-type AustralGraphicItemsConfig = array{

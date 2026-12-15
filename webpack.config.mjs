@@ -17,7 +17,7 @@ configureAustralAdmin(Encore)
   .enableSingleRuntimeChunk()
   .cleanupOutputBeforeBuild()
   .enableSourceMaps(!Encore.isProduction())
-  .enableVersioning(Encore.isProduction());
+  .enableVersioning(true);
 
 // Add the entries of the project here, e.g. .addEntry("app", "./assets/app.js") before getWebpackConfig().
 
