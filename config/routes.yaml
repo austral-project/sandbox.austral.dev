@@ -9,3 +9,7 @@
 
 controllers:
     resource: routing.controllers
+
+
+austral_website:
+    resource: '@AustralWebsiteBundle/config/routes.yaml'

@@ -322,7 +322,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             domains?: list<scalar|Param|null>,
  *             locales?: list<scalar|Param|null>,
  *         }>,
- *         globals?: array<Param|string|array{ // Default: []
+ *         globals?: array<Param|int|string|array{ // Default: []
  *             value?: mixed,
  *             message?: string|Param,
  *             parameters?: array<scalar|Param|null>,
@@ -1930,6 +1930,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     categories?: array<array{ // Default: {"container":{"label":"content_block.categories.container"},"text":{"label":"content_block.categories.text"},"media":{"label":"content_block.categories.media"},"layout":{"label":"content_block.categories.layout"},"other":{"label":"content_block.categories.other"}}
  *         label?: scalar|Param|null, // Label of the admin (translation key or text), the name by default // Default: null
  *     }>,
+ *     title_tags?: list<scalar|Param|null>,
+ *     areas?: array<list<scalar|Param|null>>,
  *     style_axes?: array<array{ // Default: {"appearance":{"enabled":true,"responsive":false,"values":["solid","outline","link"]},"color":{"enabled":true,"responsive":false,"values":["primary","secondary","tertiary"]},"size":{"enabled":true,"responsive":true,"values":["xs","sm","md","lg","xl"]},"align":{"enabled":true,"responsive":true,"values":["left","center","right"]},"spacing":{"enabled":true,"responsive":true,"values":["none","xs","sm","md","lg","xl"]},"width":{"enabled":true,"responsive":true,"values":["content","full-content","full-screen"]},"background":{"enabled":true,"responsive":false,"values":["transparent","color","image"]},"ratio":{"enabled":true,"responsive":true,"values":["square","landscape","widescreen","portrait","story"]},"fit":{"enabled":true,"responsive":true,"values":["cover","contain"]},"orientation":{"enabled":true,"responsive":true,"values":["horizontal","vertical"]},"visibility":{"enabled":true,"responsive":true,"values":["visible","hidden"]}}
  *         enabled?: bool|Param, // false removes a default axis (default: true)
  *         responsive?: bool|Param, // One value by breakpoint, mobile first (default: false, or the one of the default axis)
@@ -1952,6 +1954,47 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     max_string_length?: int|Param, // Max length of displayed strings, -1 means no limit. // Default: -1
  *     dump_destination?: scalar|Param|null, // A stream URL where dumps should be written to. // Default: null
  *     theme?: "dark"|"light"|Param, // Changes the color of the dump() output when rendered directly on the templating. "dark" (default) or "light". // Default: "dark"
+ * }
+ * @psalm-type AustralSeoConfig = array{
+ *     languages?: list<scalar|Param|null>,
+ *     defaults?: array{ // SEO settings of the URL contexts on a single domain (SingleSiteUrlContextProvider).
+ *         index?: bool|Param, // Pages can be indexed by the search engines // Default: true
+ *         follow?: bool|Param, // The search engines can follow the links of the pages // Default: true
+ *         title_suffix?: scalar|Param|null, // Added to the title of every page but the homepage // Default: null
+ *         title_suffix_homepage?: scalar|Param|null, // Added to the title of the homepage // Default: null
+ *     },
+ *     routes?: array{ // Routes of the URLs; an entity changes the route of its pages with #[UrlParameterObject(route: ...)].
+ *         page?: scalar|Param|null, // Route of the pages, with the parameter "slug" (path of the URL) // Default: "austral_website_page"
+ *         homepage?: scalar|Param|null, // Route of the URL whose path is empty (the homepage), without the parameter "slug" // Default: "austral_website_homepage"
+ *     },
+ *     redirection?: array{
+ *         auto?: bool|Param, // A redirection is created when the path of a URL changes // Default: true
+ *         allowed_domains?: list<scalar|Param|null>,
+ *     },
+ *     protection?: array{
+ *         role?: scalar|Param|null, // Role of the users who open every protected URL, the only ones to open a protected URL without password list (ROLE_ROOT always does) // Default: "ROLE_SEO_PROTECTED_ACCESS"
+ *         session_ttl?: int|Param, // Seconds a password stays valid in the session, 0 for the life of the session // Default: 0
+ *     },
+ *     robots?: array{
+ *         rules?: list<array{ // Default: []
+ *             user_agent?: list<scalar|Param|null>,
+ *             allow?: list<scalar|Param|null>,
+ *             disallow?: list<scalar|Param|null>,
+ *         }>,
+ *         ai_profile?: "open"|"cited"|"closed"|Param, // Robots of the AI: open (all allowed), cited (search and citation allowed, training refused), closed (all refused) // Default: "open"
+ *     },
+ *     nb_characters?: array{
+ *         ref_title?: int|Param, // Characters advised for the title of a page // Default: 70
+ *         ref_description?: int|Param, // Characters advised for the description of a page // Default: 150
+ *     },
+ * }
+ * @psalm-type AustralWebsiteConfig = array{
+ *     handler?: scalar|Param|null, // Service id of the default handler of the website (a WebsiteHandlerInterface), public alias austral.website.handler // Default: "Austral\\WebsiteBundle\\Handler\\WebsiteHandler"
+ *     draft_role?: scalar|Param|null, // Role of the users who see the draft pages (private, not indexed); null: nobody // Default: "ROLE_ADMIN_ACCESS"
+ *     templates?: array<array{ // Default: []
+ *         isChoice?: bool|Param, // Default: true
+ *         path?: scalar|Param|null,
+ *     }>,
  * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
@@ -1980,6 +2023,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     austral_notify?: AustralNotifyConfig,
  *     austral_mcp?: AustralMcpConfig,
  *     austral_content_block?: AustralContentBlockConfig,
+ *     austral_seo?: AustralSeoConfig,
+ *     austral_website?: AustralWebsiteConfig,
  *     "when@dev"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -2009,6 +2054,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         austral_mcp?: AustralMcpConfig,
  *         austral_content_block?: AustralContentBlockConfig,
  *         debug?: DebugConfig,
+ *         austral_seo?: AustralSeoConfig,
+ *         austral_website?: AustralWebsiteConfig,
  *     },
  *     "when@prod"?: array{
  *         imports?: ImportsConfig,
@@ -2037,6 +2084,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         austral_notify?: AustralNotifyConfig,
  *         austral_mcp?: AustralMcpConfig,
  *         austral_content_block?: AustralContentBlockConfig,
+ *         austral_seo?: AustralSeoConfig,
+ *         austral_website?: AustralWebsiteConfig,
  *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
@@ -2066,6 +2115,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         austral_notify?: AustralNotifyConfig,
  *         austral_mcp?: AustralMcpConfig,
  *         austral_content_block?: AustralContentBlockConfig,
+ *         austral_seo?: AustralSeoConfig,
+ *         austral_website?: AustralWebsiteConfig,
  *     },
  *     ...<string, ExtensionType|array{ // extra keys must follow the when@%env% pattern or match an extension alias
  *         imports?: ImportsConfig,

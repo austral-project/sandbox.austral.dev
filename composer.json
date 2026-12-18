@@ -28,6 +28,8 @@
     "austral/notify-bundle": "4.x-dev",
     "austral/mcp-bundle": "4.x-dev",
     "austral/content-block-bundle": "4.x-dev",
+    "austral/seo-bundle": "4.x-dev",
+    "austral/website-bundle": "4.x-dev",
     "doctrine/doctrine-migrations-bundle": "*",
     "symfony/messenger": "7.4.*",
     "symfony/doctrine-messenger": "7.4.*",

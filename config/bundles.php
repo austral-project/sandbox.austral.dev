@@ -31,4 +31,6 @@ return [
     Austral\McpBundle\AustralMcpBundle::class => ['all' => true],
     Austral\ContentBlockBundle\AustralContentBlockBundle::class => ['all' => true],
     Symfony\Bundle\DebugBundle\DebugBundle::class => ['dev' => true],
+    Austral\SeoBundle\AustralSeoBundle::class => ['all' => true],
+    Austral\WebsiteBundle\AustralWebsiteBundle::class => ['all' => true],
 ];

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bce9e45ce4ec239273cd6cff9687b2ab",
+    "content-hash": "749bd24edf62fa9273f59247b0c6159d",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -69,12 +69,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/admin-bundle.git",
-                "reference": "a485a35a8bed4ed0f7797a5ecc1aa6554776752f"
+                "reference": "d8749fecb88901e2a552bed1ef5f78225fbfa929"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/admin-bundle/zipball/a485a35a8bed4ed0f7797a5ecc1aa6554776752f",
-                "reference": "a485a35a8bed4ed0f7797a5ecc1aa6554776752f",
+                "url": "https://api.github.com/repos/austral-project/admin-bundle/zipball/d8749fecb88901e2a552bed1ef5f78225fbfa929",
+                "reference": "d8749fecb88901e2a552bed1ef5f78225fbfa929",
                 "shasum": ""
             },
             "require": {
@@ -173,7 +173,7 @@
                 "issues": "https://github.com/austral-project/admin-bundle/issues",
                 "source": "https://github.com/austral-project/admin-bundle/tree/4.x"
             },
-            "time": "2026-12-15T06:30:19+00:00"
+            "time": "2026-12-18T05:24:17+00:00"
         },
         {
             "name": "austral/cache-bundle",
@@ -254,12 +254,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/content-block-bundle.git",
-                "reference": "f3299bdcc806eb81ca79d86d6cacaa680682466c"
+                "reference": "dc7f460787252ae28c5b8283e5e1de4e022285b6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/content-block-bundle/zipball/f3299bdcc806eb81ca79d86d6cacaa680682466c",
-                "reference": "f3299bdcc806eb81ca79d86d6cacaa680682466c",
+                "url": "https://api.github.com/repos/austral-project/content-block-bundle/zipball/dc7f460787252ae28c5b8283e5e1de4e022285b6",
+                "reference": "dc7f460787252ae28c5b8283e5e1de4e022285b6",
                 "shasum": ""
             },
             "require": {
@@ -274,9 +274,12 @@
                 "austral/form-bundle": "^4.0",
                 "austral/list-bundle": "^4.0",
                 "doctrine/collections": "^2.2 || ^3.1",
+                "doctrine/dbal": "^4.0",
                 "doctrine/doctrine-bundle": "^3.2.2",
                 "doctrine/orm": "^3.7",
+                "doctrine/persistence": "^3.3 || ^4.0",
                 "ext-filter": "*",
+                "ext-mbstring": "*",
                 "php": ">=8.4 <9.0",
                 "psr/log": "^2.0 || ^3.0",
                 "ramsey/uuid": "^4.9.1",
@@ -344,7 +347,7 @@
                 "issues": "https://github.com/austral-project/content-block-bundle/issues",
                 "source": "https://github.com/austral-project/content-block-bundle/tree/4.x"
             },
-            "time": "2026-12-14T19:02:42+00:00"
+            "time": "2026-12-18T05:05:44+00:00"
         },
         {
             "name": "austral/contracts",
@@ -410,12 +413,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/design-bundle.git",
-                "reference": "7ff90de468e64eb79fedae8926fc984f274805f4"
+                "reference": "0ddf443c672aa7d4313e137f871b0dd631ccc9f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/7ff90de468e64eb79fedae8926fc984f274805f4",
-                "reference": "7ff90de468e64eb79fedae8926fc984f274805f4",
+                "url": "https://api.github.com/repos/austral-project/design-bundle/zipball/0ddf443c672aa7d4313e137f871b0dd631ccc9f3",
+                "reference": "0ddf443c672aa7d4313e137f871b0dd631ccc9f3",
                 "shasum": ""
             },
             "require": {
@@ -479,7 +482,7 @@
                 "issues": "https://github.com/austral-project/design-bundle/issues",
                 "source": "https://github.com/austral-project/design-bundle/tree/4.x"
             },
-            "time": "2026-12-15T06:28:40+00:00"
+            "time": "2026-12-18T04:56:06+00:00"
         },
         {
             "name": "austral/domain-bundle",
@@ -487,12 +490,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/domain-bundle.git",
-                "reference": "e47955a21b5a9b6a44aa6e7c48417635af3c689f"
+                "reference": "9560570395de2e42aa8194ec07f43756f97e3cef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/domain-bundle/zipball/e47955a21b5a9b6a44aa6e7c48417635af3c689f",
-                "reference": "e47955a21b5a9b6a44aa6e7c48417635af3c689f",
+                "url": "https://api.github.com/repos/austral-project/domain-bundle/zipball/9560570395de2e42aa8194ec07f43756f97e3cef",
+                "reference": "9560570395de2e42aa8194ec07f43756f97e3cef",
                 "shasum": ""
             },
             "require": {
@@ -524,6 +527,7 @@
                 "austral/form-bundle": "^4.0",
                 "austral/list-bundle": "^4.0",
                 "austral/security-bundle": "^4.0",
+                "austral/seo-bundle": "^4.0",
                 "friendsofphp/php-cs-fixer": "^3.64",
                 "phpstan/phpstan": "^2.0",
                 "phpstan/phpstan-symfony": "^2.0",
@@ -537,7 +541,8 @@
                 "symfony/validator": "^7.4"
             },
             "suggest": {
-                "austral/admin-bundle": "The module of the domains and a list by domain for the entities filtered by domain (src/Bridge/Admin)"
+                "austral/admin-bundle": "The module of the domains and a list by domain for the entities filtered by domain (src/Bridge/Admin)",
+                "austral/seo-bundle": "The URL contexts of the domains: a URL by site and language (src/Bridge/Seo)"
             },
             "default-branch": true,
             "type": "symfony-bundle",
@@ -576,7 +581,7 @@
                 "security": "https://github.com/austral-project/.github/blob/master/SECURITY.md",
                 "source": "https://github.com/austral-project/domain-bundle"
             },
-            "time": "2026-12-14T19:02:56+00:00"
+            "time": "2026-12-18T05:02:32+00:00"
         },
         {
             "name": "austral/email-bundle",
@@ -584,12 +589,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/email-bundle.git",
-                "reference": "00ff0a886eb54adc7f85531e7482b146af92b0e2"
+                "reference": "290e16cfaa4a0531c390dabd9b521d93ff7aec50"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/email-bundle/zipball/00ff0a886eb54adc7f85531e7482b146af92b0e2",
-                "reference": "00ff0a886eb54adc7f85531e7482b146af92b0e2",
+                "url": "https://api.github.com/repos/austral-project/email-bundle/zipball/290e16cfaa4a0531c390dabd9b521d93ff7aec50",
+                "reference": "290e16cfaa4a0531c390dabd9b521d93ff7aec50",
                 "shasum": ""
             },
             "require": {
@@ -677,7 +682,7 @@
                 "issues": "https://github.com/austral-project/email-bundle/issues",
                 "source": "https://github.com/austral-project/email-bundle/tree/4.x"
             },
-            "time": "2026-12-14T19:04:39+00:00"
+            "time": "2026-12-18T05:03:15+00:00"
         },
         {
             "name": "austral/entity-bundle",
@@ -766,12 +771,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/entity-file-bundle.git",
-                "reference": "5188eff828ebfbc1d26d0f7db12ffabf164378de"
+                "reference": "2cd5d78b46277705a9662dfa4cd8ff82215dae9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/entity-file-bundle/zipball/5188eff828ebfbc1d26d0f7db12ffabf164378de",
-                "reference": "5188eff828ebfbc1d26d0f7db12ffabf164378de",
+                "url": "https://api.github.com/repos/austral-project/entity-file-bundle/zipball/2cd5d78b46277705a9662dfa4cd8ff82215dae9a",
+                "reference": "2cd5d78b46277705a9662dfa4cd8ff82215dae9a",
                 "shasum": ""
             },
             "require": {
@@ -788,6 +793,7 @@
                 "symfony/config": "^7.4",
                 "symfony/console": "^7.4",
                 "symfony/dependency-injection": "^7.4",
+                "symfony/event-dispatcher-contracts": "^3.5",
                 "symfony/filesystem": "^7.4",
                 "symfony/form": "^7.4",
                 "symfony/html-sanitizer": "^7.4",
@@ -849,7 +855,7 @@
                 "issues": "https://github.com/austral-project/entity-file-bundle/issues",
                 "source": "https://github.com/austral-project/entity-file-bundle/tree/4.x"
             },
-            "time": "2026-12-14T18:57:30+00:00"
+            "time": "2026-12-18T04:16:09+00:00"
         },
         {
             "name": "austral/entity-translate-bundle",
@@ -996,12 +1002,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/form-bundle.git",
-                "reference": "457ba7b4e3e4cadb6a12558372fef6404fdb75c7"
+                "reference": "8d72b8ac8d9b1b912d013deabc30fb6a553fc66b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/form-bundle/zipball/457ba7b4e3e4cadb6a12558372fef6404fdb75c7",
-                "reference": "457ba7b4e3e4cadb6a12558372fef6404fdb75c7",
+                "url": "https://api.github.com/repos/austral-project/form-bundle/zipball/8d72b8ac8d9b1b912d013deabc30fb6a553fc66b",
+                "reference": "8d72b8ac8d9b1b912d013deabc30fb6a553fc66b",
                 "shasum": ""
             },
             "require": {
@@ -1064,7 +1070,7 @@
                 "issues": "https://github.com/austral-project/form-bundle/issues",
                 "source": "https://github.com/austral-project/form-bundle/tree/4.x"
             },
-            "time": "2026-12-14T19:03:57+00:00"
+            "time": "2026-12-18T05:00:35+00:00"
         },
         {
             "name": "austral/graphic-items-bundle",
@@ -1297,12 +1303,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/log-bundle.git",
-                "reference": "5c6545fab9613365c5561f29221fa7594ae0a5f9"
+                "reference": "9a42f1fb6e301620c3d9122d80c80a767f0554f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/log-bundle/zipball/5c6545fab9613365c5561f29221fa7594ae0a5f9",
-                "reference": "5c6545fab9613365c5561f29221fa7594ae0a5f9",
+                "url": "https://api.github.com/repos/austral-project/log-bundle/zipball/9a42f1fb6e301620c3d9122d80c80a767f0554f2",
+                "reference": "9a42f1fb6e301620c3d9122d80c80a767f0554f2",
                 "shasum": ""
             },
             "require": {
@@ -1383,7 +1389,7 @@
                 "issues": "https://github.com/austral-project/log-bundle/issues",
                 "source": "https://github.com/austral-project/log-bundle/tree/4.x"
             },
-            "time": "2026-12-14T19:04:09+00:00"
+            "time": "2026-12-17T17:06:02+00:00"
         },
         {
             "name": "austral/mcp-bundle",
@@ -1589,12 +1595,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/security-bundle.git",
-                "reference": "09ce1b24331ab4c37b5b818b52a2ee98e1534578"
+                "reference": "5f4af1171799a602fffefc1b495570e4d0e9106d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/security-bundle/zipball/09ce1b24331ab4c37b5b818b52a2ee98e1534578",
-                "reference": "09ce1b24331ab4c37b5b818b52a2ee98e1534578",
+                "url": "https://api.github.com/repos/austral-project/security-bundle/zipball/5f4af1171799a602fffefc1b495570e4d0e9106d",
+                "reference": "5f4af1171799a602fffefc1b495570e4d0e9106d",
                 "shasum": ""
             },
             "require": {
@@ -1668,7 +1674,117 @@
                 "issues": "https://github.com/austral-project/security-bundle/issues",
                 "source": "https://github.com/austral-project/security-bundle/tree/4.x"
             },
-            "time": "2026-12-14T19:03:16+00:00"
+            "time": "2026-12-18T05:03:58+00:00"
+        },
+        {
+            "name": "austral/seo-bundle",
+            "version": "4.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/austral-project/seo-bundle.git",
+                "reference": "b40d5dba6f762b4ff4b217d3d18d5368e8634eea"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/austral-project/seo-bundle/zipball/b40d5dba6f762b4ff4b217d3d18d5368e8634eea",
+                "reference": "b40d5dba6f762b4ff4b217d3d18d5368e8634eea",
+                "shasum": ""
+            },
+            "require": {
+                "austral/cache-bundle": "^4.0",
+                "austral/contracts": "^4.0",
+                "austral/entity-bundle": "^4.0",
+                "austral/entity-file-bundle": "^4.0",
+                "austral/http-bundle": "^4.0",
+                "austral/tools-bundle": "^4.0",
+                "doctrine/collections": "^2.2 || ^3.1",
+                "doctrine/dbal": "^4.0",
+                "doctrine/doctrine-bundle": "^3.2.2",
+                "doctrine/orm": "^3.7",
+                "doctrine/persistence": "^3.3 || ^4.0",
+                "php": ">=8.4 <9.0",
+                "psr/log": "^3.0",
+                "ramsey/uuid": "^4.9.1",
+                "symfony/cache-contracts": "^3.5",
+                "symfony/config": "^7.4",
+                "symfony/console": "^7.4",
+                "symfony/dependency-injection": "^7.4",
+                "symfony/event-dispatcher-contracts": "^3.5",
+                "symfony/http-foundation": "^7.4",
+                "symfony/http-kernel": "^7.4",
+                "symfony/rate-limiter": "^7.4",
+                "symfony/routing": "^7.4",
+                "symfony/security-core": "^7.4",
+                "symfony/security-csrf": "^7.4",
+                "symfony/service-contracts": "^3.5",
+                "symfony/twig-bundle": "^7.4",
+                "symfony/ux-twig-component": "^2.0",
+                "symfony/validator": "^7.4",
+                "symfony/yaml": "^7.4",
+                "twig/twig": "^3.21"
+            },
+            "require-dev": {
+                "austral/admin-bundle": "^4.0",
+                "austral/design-bundle": "^4.0",
+                "austral/elastic-search-bundle": "^4.0",
+                "austral/filter-bundle": "^4.0",
+                "austral/form-bundle": "^4.0",
+                "austral/list-bundle": "^4.0",
+                "austral/security-bundle": "^4.0",
+                "friendsofphp/php-cs-fixer": "^3.64",
+                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan-symfony": "^2.0",
+                "phpunit/phpunit": "^11.5",
+                "symfony/browser-kit": "^7.4",
+                "symfony/css-selector": "^7.4",
+                "symfony/dom-crawler": "^7.4",
+                "symfony/framework-bundle": "^7.4",
+                "symfony/options-resolver": "^7.4",
+                "symfony/security-bundle": "^7.4"
+            },
+            "suggest": {
+                "austral/admin-bundle": "The modules of the URLs, of the redirections and of the password lists, the SEO of the forms of the objects, the status of their URLs in their lists (src/Bridge/Admin)",
+                "austral/elastic-search-bundle": "A document by URL of the indexed objects, the protected URLs excluded (src/Bridge/ElasticSearch)"
+            },
+            "default-branch": true,
+            "type": "symfony-bundle",
+            "autoload": {
+                "psr-4": {
+                    "Austral\\SeoBundle\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Matthieu Beurel",
+                    "email": "matthieu@austral.dev",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Austral contributors",
+                    "homepage": "https://github.com/austral-project/seo-bundle/graphs/contributors"
+                }
+            ],
+            "description": "Austral Seo Bundle: URLs, redirections, SEO, sitemap, robots.txt and protection of the pages of Austral entities",
+            "homepage": "https://austral.dev",
+            "keywords": [
+                "Austral",
+                "admin",
+                "bundle",
+                "cms",
+                "seo",
+                "symfony"
+            ],
+            "support": {
+                "docs": "https://austral.dev",
+                "issues": "https://github.com/austral-project/seo-bundle/issues",
+                "security": "https://github.com/austral-project/.github/blob/master/SECURITY.md",
+                "source": "https://github.com/austral-project/seo-bundle"
+            },
+            "time": "2026-12-18T05:05:00+00:00"
         },
         {
             "name": "austral/tools-bundle",
@@ -1676,12 +1792,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/austral-project/tools-bundle.git",
-                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7"
+                "reference": "2fa104eef031ed930237fd817b9f2f6c8c3e8f10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/348fcfd933c002a444649cb08e2ae812a07b9ca7",
-                "reference": "348fcfd933c002a444649cb08e2ae812a07b9ca7",
+                "url": "https://api.github.com/repos/austral-project/tools-bundle/zipball/2fa104eef031ed930237fd817b9f2f6c8c3e8f10",
+                "reference": "2fa104eef031ed930237fd817b9f2f6c8c3e8f10",
                 "shasum": ""
             },
             "require": {
@@ -1761,7 +1877,117 @@
                 "issues": "https://github.com/austral-project/tools-bundle/issues",
                 "source": "https://github.com/austral-project/tools-bundle/tree/4.x"
             },
-            "time": "2026-12-11T04:53:38+00:00"
+            "time": "2026-12-18T05:15:44+00:00"
+        },
+        {
+            "name": "austral/website-bundle",
+            "version": "4.x-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/austral-project/website-bundle.git",
+                "reference": "f87ea0e59b6adcf728f797e1f8a6e9824f8aa7f1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/austral-project/website-bundle/zipball/f87ea0e59b6adcf728f797e1f8a6e9824f8aa7f1",
+                "reference": "f87ea0e59b6adcf728f797e1f8a6e9824f8aa7f1",
+                "shasum": ""
+            },
+            "require": {
+                "austral/content-block-bundle": "^4.0",
+                "austral/contracts": "^4.0",
+                "austral/domain-bundle": "^4.0",
+                "austral/entity-bundle": "^4.0",
+                "austral/entity-file-bundle": "^4.0",
+                "austral/entity-translate-bundle": "^4.0",
+                "austral/http-bundle": "^4.0",
+                "austral/seo-bundle": "^4.0",
+                "austral/tools-bundle": "^4.0",
+                "doctrine/collections": "^2.2 || ^3.1",
+                "doctrine/doctrine-bundle": "^3.2.2",
+                "doctrine/orm": "^3.7",
+                "doctrine/persistence": "^3.3 || ^4.0",
+                "gedmo/doctrine-extensions": "^3.0",
+                "php": ">=8.4 <9.0",
+                "psr/clock": "^1.0",
+                "psr/container": "^2.0",
+                "psr/log": "^3.0",
+                "ramsey/uuid": "^4.9.1",
+                "symfony/config": "^7.4",
+                "symfony/dependency-injection": "^7.4",
+                "symfony/doctrine-bridge": "^7.4",
+                "symfony/event-dispatcher": "^7.4",
+                "symfony/event-dispatcher-contracts": "^3.5",
+                "symfony/http-foundation": "^7.4",
+                "symfony/http-kernel": "^7.4",
+                "symfony/routing": "^7.4",
+                "symfony/security-core": "^7.4",
+                "symfony/service-contracts": "^3.5",
+                "symfony/translation-contracts": "^3.5",
+                "symfony/validator": "^7.4",
+                "symfony/yaml": "^7.4",
+                "twig/twig": "^3.21"
+            },
+            "require-dev": {
+                "austral/admin-bundle": "^4.0",
+                "austral/design-bundle": "^4.0",
+                "austral/filter-bundle": "^4.0",
+                "austral/form-bundle": "^4.0",
+                "austral/list-bundle": "^4.0",
+                "friendsofphp/php-cs-fixer": "^3.64",
+                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan-symfony": "^2.0",
+                "phpunit/phpunit": "^11.5",
+                "symfony/browser-kit": "^7.4",
+                "symfony/css-selector": "^7.4",
+                "symfony/dom-crawler": "^7.4",
+                "symfony/form": "^7.4",
+                "symfony/framework-bundle": "^7.4",
+                "symfony/security-bundle": "^7.4",
+                "symfony/twig-bundle": "^7.4"
+            },
+            "suggest": {
+                "austral/admin-bundle": "The modules of the pages and of the variables, the button \"Create a page\" of the dashboard, the choice of the template of the pages (src/Bridge/Admin)",
+                "austral/form-bundle": "The variables of the website in the wysiwyg editors of the admin (src/Bridge/Admin)"
+            },
+            "default-branch": true,
+            "type": "symfony-bundle",
+            "autoload": {
+                "psr-4": {
+                    "Austral\\WebsiteBundle\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Matthieu Beurel",
+                    "email": "matthieu@austral.dev",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Austral contributors",
+                    "homepage": "https://github.com/austral-project/website-bundle/graphs/contributors"
+                }
+            ],
+            "description": "Austral Website Bundle: the pages, the variables and the requests of the website of an Austral project",
+            "homepage": "https://austral.dev",
+            "keywords": [
+                "Austral",
+                "bundle",
+                "cms",
+                "symfony",
+                "website"
+            ],
+            "support": {
+                "docs": "https://austral.dev",
+                "issues": "https://github.com/austral-project/website-bundle/issues",
+                "security": "https://github.com/austral-project/.github/blob/master/SECURITY.md",
+                "source": "https://github.com/austral-project/website-bundle"
+            },
+            "time": "2026-12-18T05:23:46+00:00"
         },
         {
             "name": "brick/math",
@@ -11687,7 +11913,9 @@
         "austral/mcp-bundle": 20,
         "austral/notify-bundle": 20,
         "austral/security-bundle": 20,
-        "austral/tools-bundle": 20
+        "austral/seo-bundle": 20,
+        "austral/tools-bundle": 20,
+        "austral/website-bundle": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
